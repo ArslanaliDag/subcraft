@@ -1,0 +1,5 @@
+faster-whisper>=1.0.0
+imageio-ffmpeg>=0.4.9
+# PyAV 19.x удалил параметр metadata_errors, который использует faster-whisper.
+# Фиксируем версию, чтобы декодирование аудио не падало.
+av==12.3.0
