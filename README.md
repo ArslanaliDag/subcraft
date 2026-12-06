@@ -5,11 +5,22 @@ Whisper не знает (например, лакский). Границы ре�
 с помощью **Silero VAD** — детектора голоса/пауз, который работает для любого
 языка (ищет не слова, а наличие речи и тишины). Сам перевод ты пишешь сам.
 
-## Установка (один раз)
+## Установка
+
+> Для текущих версий библиотек в файле `requirements.txt` совместима версия [Python 3.11.18](https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.
 
 ```powershell
-# достаточно одной команды — всё необходимое ставится автоматически
-python -m pip install -r requirements.txt
+# Можно и без -3.11
+python -3.11 -m venv .venv
+
+# Активируем
+.\.venv\Scripts\Activate.ps1
+
+# Обновляем pip
+python -m pip install --upgrade pip
+
+# Устанавливаем
+pip install -r requirements.txt
 ```
 
 ffmpeg отдельно устанавливать **не нужно**: пакет `imageio-ffmpeg`
