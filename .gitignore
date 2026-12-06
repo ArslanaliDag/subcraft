@@ -1,6 +1,5 @@
 __pycache__
 venv/
-result.mp4
-video.mp4
-subtitles.srt
-perevod.txt
+*.mp4
+*.srt
+*.txt
