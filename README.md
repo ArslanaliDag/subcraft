@@ -7,7 +7,7 @@ Whisper не знает (например, лакский). Границы ре�
 
 ## Установка
 
-> Для текущих версий библиотек в файле `requirements.txt` совместима версия [Python 3.11.18](https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.
+> Для текущих версий библиотек в файле `requirements.txt` совместима версия [Python 3.11.18](https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64).
 
 ```powershell
 # Можно и без -3.11
